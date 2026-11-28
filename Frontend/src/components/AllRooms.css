@@ -1,0 +1,15 @@
+.all-rooms-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(1rem, 3vw, 2rem);
+  text-align: center;
+}
+
+.rooms-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  justify-content: center;
+  gap: clamp(1rem, 2vw, 1.5rem);
+  width: 100%;
+}

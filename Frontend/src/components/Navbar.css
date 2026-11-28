@@ -1,0 +1,121 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  width: 100%;
+  min-height: 72px;
+  padding: 0.85rem clamp(1rem, 4vw, 3rem);
+  background: rgba(31, 41, 51, 0.96);
+  backdrop-filter: blur(12px);
+  color: #f8f8f8;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 24px rgba(20, 28, 33, 0.12);
+}
+
+.navbar h1 {
+  margin: 0;
+  flex-shrink: 0;
+  font-family: "Manrope", "Inter", sans-serif;
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+  letter-spacing: -0.02em;
+}
+
+.navbar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.35rem;
+}
+
+.navbar ul li a,
+.navbar .logout {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.navbar ul li a {
+  color: #f8f8f8;
+  text-decoration: none;
+}
+
+.navbar ul li a:hover {
+  background: rgba(248, 185, 150, 0.14);
+  color: #ffd9c2;
+}
+
+.navbar .logout {
+  cursor: pointer;
+  background: #f8b996;
+  color: #1f2933;
+  font-weight: 700;
+}
+
+.navbar .logout:hover {
+  background: #ffc9a9;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding: 0.65rem 0.4rem 0.65rem 0.8rem;
+  color: rgba(248, 248, 248, 0.74);
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.navbar-user strong {
+  max-width: 180px;
+  overflow: hidden;
+  color: #fff;
+  font-size: 0.92rem;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 680px) {
+  .navbar {
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    padding: 0.65rem 0.75rem;
+  }
+
+  .navbar h1 {
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar ul {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .navbar ul li a,
+  .navbar .logout {
+    min-height: 38px;
+    padding: 0.5rem 0.62rem;
+    font-size: 0.88rem;
+  }
+
+  .navbar-user {
+    padding: 0.45rem 0.3rem;
+    font-size: 0.76rem;
+  }
+
+  .navbar-user strong {
+    max-width: 110px;
+    font-size: 0.82rem;
+  }
+}

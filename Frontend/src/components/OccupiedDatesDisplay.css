@@ -1,0 +1,120 @@
+.occupied-dates-container {
+  width: calc(100% - 2rem);
+  max-width: 1080px;
+  margin: 2rem auto;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid #e3e9e9;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 14px 36px rgba(31, 41, 51, 0.09);
+}
+
+.bookings-header {
+  margin-bottom: 1.5rem;
+}
+
+.bookings-header > span {
+  color: #b16f4c;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.bookings-header h1 {
+  margin: 0.2rem 0 0.35rem;
+  color: #26353a;
+  font-family: "Manrope", "Inter", sans-serif;
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+}
+
+.bookings-header p {
+  margin: 0;
+  color: #748188;
+}
+
+.bookings-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 1rem;
+}
+
+.booking-card {
+  min-width: 0;
+  padding: 1.1rem;
+  border: 1px solid #e1e8e8;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #fff, #f8fbfa);
+  box-shadow: 0 5px 16px rgba(31, 41, 51, 0.05);
+}
+
+.booking-card__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid #e9eeee;
+}
+
+.booking-card__heading span {
+  color: #b16f4c;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.booking-card__heading h2 {
+  margin: 0.2rem 0 0;
+  color: #26353a;
+  font-size: 1.15rem;
+}
+
+.booking-room-count {
+  flex-shrink: 0;
+  padding: 0.45rem 0.65rem;
+  border-radius: 999px;
+  background: #f8e9df;
+  color: #854e35;
+  font-size: 0.82rem;
+}
+
+.booking-card__dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding-top: 0.85rem;
+}
+
+.booking-card__dates p {
+  min-width: 0;
+  margin: 0;
+}
+
+.booking-card__dates span {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #77858a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.booking-card__dates strong {
+  color: #34444a;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 560px) {
+  .occupied-dates-container {
+    width: calc(100% - 1rem);
+    margin: 1rem auto;
+    padding: 1rem;
+  }
+
+  .booking-card__dates {
+    grid-template-columns: 1fr;
+  }
+}
